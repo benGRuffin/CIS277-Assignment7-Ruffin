@@ -1,0 +1,9 @@
+# Build output
+*.exe
+*.o
+directory_demo
+student_tests
+cmake-build-*/
+
+# CLion project files
+.idea/
